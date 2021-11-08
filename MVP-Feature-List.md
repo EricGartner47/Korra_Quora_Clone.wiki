@@ -12,6 +12,7 @@
 * should be associated to a specific question
 ## 4. Search Questions
 * search by keywords in the questions
+## 5. Hosting on Heroku
 
 
 ## Bonus: 
