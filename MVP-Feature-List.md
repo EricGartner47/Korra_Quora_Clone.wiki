@@ -10,13 +10,13 @@
 ## 3. Post an Answer to Questions
 * should be associated to the user
 * should be associated to a specific question
-## 4. Search Questions
+## 4. Search for Questions
 * search by keywords in the questions
 ## 5. Hosting on Heroku
 
 
 ## Bonus: 
-* Upvotes/downvotes, order/sort
+* Upvotes/downvotes, order/sort questions
 * Replies to comments
 * Search questions by Topics
 
