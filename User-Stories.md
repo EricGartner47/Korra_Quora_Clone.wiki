@@ -50,13 +50,13 @@
 - When I am on a question, I can post an answer
 ## View Answer
 * As a logged in User, I want to be able to view answers from a question
-1./questions/:id
+1. /questions/:id
 - when I am on a question, I can view all the answers to the question
 ## Update Answer
 * As a logged in User, I want to be able to edit my own answers
-1./questions/:id
+1. /questions/:id
 - when I am on a question w/ my answer, I can update my answer 
 ## Delete Answer
 * As a logged in User, I want to be able to delete my own answers 
-1./questions/:id
+1. /questions/:id
 - when I am on a question w/ my answer, I can delete my answer 
