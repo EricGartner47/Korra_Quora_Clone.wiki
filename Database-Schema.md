@@ -8,6 +8,14 @@ Users
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
 
+Topics
+| Column name   | Data Type     | Details                   |
+| ------------- | ------------- | ------------------------- |
+| id            | integer       | not null, PK              |
+| topic         | string        | not null                  |
+| created_at    | datetime      | not null                  |
+| updated_at    | datetime      | not null                  |
+
 Questions
 | Column name   | Data Type     | Details                   |
 | ------------- | ------------- | ------------------------- |
@@ -17,6 +25,7 @@ Questions
 | topicId       | integer       | not null, FK              |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
+* topicId references topics table
 
 Answers
 | Column name   | Data Type     | Details                   |
@@ -26,6 +35,7 @@ Answers
 | questionId    | integer       | not null, FK              |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
+* questionId references questions table
 
 Comments
 | Column name   | Data Type     | Details                   |
@@ -35,14 +45,7 @@ Comments
 | answerId      | integer       | not null, FK              |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
-
-Topics
-| Column name   | Data Type     | Details                   |
-| ------------- | ------------- | ------------------------- |
-| id            | integer       | not null, PK              |
-| topic         | string        | not null                  |
-| created_at    | datetime      | not null                  |
-| updated_at    | datetime      | not null                  |
+* answerId references Answers table
 
 Bonus: Comments on Comments
 | Column name   | Data Type     | Details                   |
@@ -52,3 +55,4 @@ Bonus: Comments on Comments
 | commentId     | integer       | not null, FK              |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
+* commentId references comments table
