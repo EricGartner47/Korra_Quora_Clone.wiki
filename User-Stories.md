@@ -15,7 +15,7 @@
 2. When I enter invalid data
 - I would the site to inform me of invalid info I entered, so that I can try again w/o needing to refill forms I entered valid data into
 ## Demo User
-* As an unregistered User, I would like to an easy to find and clear button to allow you to visit the site as a guest w/o signing up
+* As an unregistered User, I would like an easy to find button to allow me to visit the site as a guest w/o signing up
 1. When I'm on the `/signup` or `/login` page
 - I can click on demo user button to log me in and allow me access as a normal user, so that I can test the site's features w/o signing up
 ## Log Out
