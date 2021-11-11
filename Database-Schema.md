@@ -1,6 +1,54 @@
 Users
-| Column name   | Data Type     | Details      |
-| ------------- | ------------- | ------------ |
+| Column name   | Data Type     | Details                   |
+| ------------- | ------------- | ------------------------- |
 | id            | integer       | not null, PK              |
 | username      | string        | not null, unique          |
 | email         | string        | not null, indexed, unique |
+| password      | string.binary | not null                  |
+| created_at    | datetime      | not null                  |
+| updated_at    | datetime      | not null                  |
+
+Questions
+| Column name   | Data Type     | Details                   |
+| ------------- | ------------- | ------------------------- |
+| id            | integer       | not null, PK              |
+| title         | string        | not null                  |
+| description   | text          | not null                  |
+| topicId       | integer       | not null, FK              |
+| created_at    | datetime      | not null                  |
+| updated_at    | datetime      | not null                  |
+
+Answers
+| Column name   | Data Type     | Details                   |
+| ------------- | ------------- | ------------------------- |
+| id            | integer       | not null, PK              |
+| content       | text          | not null                  |
+| questionId    | integer       | not null, FK              |
+| created_at    | datetime      | not null                  |
+| updated_at    | datetime      | not null                  |
+
+Comments
+| Column name   | Data Type     | Details                   |
+| ------------- | ------------- | ------------------------- |
+| id            | integer       | not null, PK              |
+| content       | text          | not null                  |
+| answerId      | integer       | not null, FK              |
+| created_at    | datetime      | not null                  |
+| updated_at    | datetime      | not null                  |
+
+Topics
+| Column name   | Data Type     | Details                   |
+| ------------- | ------------- | ------------------------- |
+| id            | integer       | not null, PK              |
+| topic         | string        | not null                  |
+| created_at    | datetime      | not null                  |
+| updated_at    | datetime      | not null                  |
+
+Bonus: Comments on Comments
+| Column name   | Data Type     | Details                   |
+| ------------- | ------------- | ------------------------- |
+| id            | integer       | not null, PK              |
+| content       | text          | not null                  |
+| commentId     | integer       | not null, FK              |
+| created_at    | datetime      | not null                  |
+| updated_at    | datetime      | not null                  |
