@@ -1,8 +1,9 @@
 # Users
 ## Sign Up
 * As an unregistered User, I want to be able to sign up for the website via a sign up form
-1. When I'm on the `/signup` page
-- I would like to be able to enter my email, username, and password
+1. When I'm on the `/login` page
+- I would like click a button that would display a signup modal
+- I would like to be able to enter my email, username, and password onto that modal 
 - I would like the site to log me in after signing up, so that I can access the site's functionality
 2. When I enter invalid data
 - I would the site to inform me of invalid info I entered, so that I can try again w/o needing to refill forms I entered valid data into
