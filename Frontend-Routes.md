@@ -27,10 +27,9 @@ This page displays an individual question with associated answers and votes, as 
 ***
 `/questions/:id/edit`
 ***
-This page displays an individual question, as well as a navigation bar and a logout button _because a user cannot edit a question unless he/she owns the question and is logged in._ Additionally, the page will display a delete button. 
+This page displays an individual question, as well as a navigation bar and a logout button _because a user cannot edit a question unless he/she owns the question and is logged in._ 
 
-* `PUT/PATCH /questions/:id`
-* `DELETE /questions/:id` 
+* `PUT /questions/:id/edit`
 
 ***
 `/questions/create`
