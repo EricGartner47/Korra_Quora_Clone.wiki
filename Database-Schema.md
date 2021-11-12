@@ -23,6 +23,7 @@ Questions
 | title         | string        | not null                  |
 | description   | text          | not null                  |
 | topicId       | integer       | not null, FK              |
+| userId        | integer       | not null, FK              |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
 * topicId references topics table
