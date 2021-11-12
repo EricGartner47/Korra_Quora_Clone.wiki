@@ -1,4 +1,4 @@
-![Table Diagram](https://drive.google.com/file/d/1SPuYunrlKCYvBQzmHa6Fh81dEUWT7cKx/preview)
+![Table Diagram](https://github.com/EricGartner47/QuoraClone-GroupProject/blob/main/Korra%20.png)
 Users
 | Column name   | Data Type     | Details                   |
 | ------------- | ------------- | ------------------------- |
