@@ -41,6 +41,11 @@
   * When I'm on the `/questions`
     * I can view the 10 most recent questions
       * So that I can read and interact with most recent questions
+## Search Questions
+* As a logged in User, I want to be able to search questions by topic via the search bar
+  * When I'm on the `/questions`
+    * I can view the 10 most recent question searches 
+      * So that I can search, then read and interact with most recent questions by my search
 ## Update Question
 * As a logged in User, I want to be able to update a question I posted
   * When I am on the `/questions/:id/edit`
