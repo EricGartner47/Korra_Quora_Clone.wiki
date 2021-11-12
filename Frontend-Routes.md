@@ -37,9 +37,5 @@ This page displays an individual question with associated answers and votes, as 
 * `DELETE /questions/:id/upVotes` 
 * `POST /questions/:id/downVotes`
 * `DELETE /questions/:id/downVotes` 
-* `POST /questions/:id/answers`
-* `DELETE /questions/:id/answers` 
-* `POST /questions/:id/comments`
-* `DELETE /questions/:id/comments` 
 * `POST /questions/:id/comments_on_comments`
 * `DELETE /questions/:id/comments_on_comments` 
