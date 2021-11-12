@@ -28,7 +28,7 @@ Questions
 | userId        | integer       | not null, FK              |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
-* topicId references topics table
+* `topicId` references `topics` table
 
 Answers
 | Column name   | Data Type     | Details                   |
@@ -38,7 +38,7 @@ Answers
 | questionId    | integer       | not null, FK              |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
-* questionId references questions table
+* `questionId` references `questions` table
 
 Comments
 | Column name   | Data Type     | Details                   |
@@ -48,7 +48,7 @@ Comments
 | answerId      | integer       | not null, FK              |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
-* answerId references Answers table
+* `answerId` references `answers` table
 
 Bonus: Comments on Comments
 | Column name   | Data Type     | Details                   |
@@ -58,4 +58,4 @@ Bonus: Comments on Comments
 | commentId     | integer       | not null, FK              |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
-* commentId references comments table
+* `commentId` references `comments` table
