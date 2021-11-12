@@ -1,4 +1,4 @@
-![Table Diagram](https://dbdiagram.io/d/618db1c402cf5d186b522321.jpg)
+![Table Diagram](https://drive.google.com/file/d/1SPuYunrlKCYvBQzmHa6Fh81dEUWT7cKx/view?usp=sharing)
 Users
 | Column name   | Data Type     | Details                   |
 | ------------- | ------------- | ------------------------- |
