@@ -1,4 +1,4 @@
-![https://dbdiagram.io/d/618db1c402cf5d186b522321](Table Diagram)
+[https://dbdiagram.io/d/618db1c402cf5d186b522321](Table Diagram)
 
 
 Users
