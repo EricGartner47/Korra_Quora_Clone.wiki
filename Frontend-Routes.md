@@ -48,9 +48,9 @@ This page allows a user to post an answer to a question via a form. Additionally
 * `POST /questions/:id/answers`
 
 ***
-`/questions/:id/comments`
+`/questions/:id/answers/:id/comments`
 ***
 This page allows a user to post an comment to an answer via a form. Additionally, there will be a logout button. 
 
-* `POST /questions/:id/comments`
+* `POST /questions/:id/answers/:id/comments`
 
