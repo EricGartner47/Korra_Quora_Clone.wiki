@@ -30,10 +30,16 @@ This page displays an individual question, as well as a navigation bar and a log
 ***
 `/questions/:id`
 ***
-This page displays an individual question with associated comments and votes, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the question, the page also displays an update and a delete button. The update button will redirect the user to the `/questions/:id/edit` page. Logged in users can upvote or downvote a question as well as an answer. Logged in users can also post comments to answers, as well as comments on comments to answers. The logged in owners of those comments can update or delete them. 
+This page displays an individual question with associated answers and votes, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the question, the page also displays an update and a delete button. The update button will redirect the user to the `/questions/:id/edit` page. Logged in users can upvote or downvote a question as well as an answer. Logged in users can also post comments to answers, as well as comments on comments to answers. The logged in owners of those comments can update or delete them. 
 
 * `GET /questions/:id`
-* `POST /questions/:id/votes`
-* `DELETE /questions/:id/votes`
+* `POST /questions/:id/upVotes`
+* `DELETE /questions/:id/upVotes` 
+* `POST /questions/:id/downVotes`
+* `DELETE /questions/:id/downVotes` 
+* `POST /questions/:id/answers`
+* `DELETE /questions/:id/answers` 
 * `POST /questions/:id/comments`
 * `DELETE /questions/:id/comments` 
+* `POST /questions/:id/comments_on_comments`
+* `DELETE /questions/:id/comments_on_comments` 
