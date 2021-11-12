@@ -59,3 +59,25 @@ Bonus: Comments on Comments
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
 * `commentId` references `comments` table
+
+Bonus: Upvotes
+| Column name   | Data Type     | Details                   |
+| ------------- | ------------- | ------------------------- |
+| id            | integer       | not null, PK              |
+| questionsId   | integer       | not null, FK              |
+| usersId       | integer       | not null, FK              |
+| created_at    | datetime      | not null                  |
+| updated_at    | datetime      | not null                  |
+* `questionsId` references `questions` table
+* `usersId` references `users` table
+
+Bonus: Downvotes
+| Column name   | Data Type     | Details                   |
+| ------------- | ------------- | ------------------------- |
+| id            | integer       | not null, PK              |
+| questionsId   | integer       | not null, FK              |
+| usersId       | integer       | not null, FK              |
+| created_at    | datetime      | not null                  |
+| updated_at    | datetime      | not null                  |
+* `questionsId` references `questions` table
+* `usersId` references `users` table
