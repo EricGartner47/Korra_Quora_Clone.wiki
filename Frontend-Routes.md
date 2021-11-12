@@ -3,11 +3,10 @@ User-facing routes
 ***
 `/`
 ***
-Log in page
-This page display a log in form. If the user is not logged in or signed up, a modal will pop up asking the user to login or signup. 
+Log in page. This page display a log in form. If the user is not logged in or signed up, a modal will pop up asking the user to login or signup. 
 
 * `GET /`
-* `POST /`
+* `POST /login`
 * `POST /sign-up`
 
 ***
