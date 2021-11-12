@@ -32,7 +32,7 @@
 
 # Questions
 ## Create Question
-* As a logged in User, I want to be able to post a question
+* As a logged in User, I want to be able to post a question with a topic tag from a drop down 
   * When I'm on the `/questions` page 
     * I can write and submit a new question
       * So that I can share my questions
