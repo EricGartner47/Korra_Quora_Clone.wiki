@@ -56,7 +56,7 @@
 # Answers
 ## Create Answer
 * As a logged in User, I want to be able to post an answer
-  * When I'm on the `/questions/:id/answer` page 
+  * When I'm on the `/questions/:id/answers` page 
     * I can write and submit a new answer
       * So that I can share my answers
 ## View Answer
@@ -79,7 +79,7 @@
 # Comments
 ## Create Comment
 * As a logged in User, I want to be able to post a comment to an answer
-  * When I'm on the `/questions/:id/answer/:id/comments` page 
+  * When I'm on the `/questions/:id/answers/:id/comments` page 
     * I can write and submit a new comment
       * So that I can share my comments
 ## View Comment
