@@ -13,10 +13,9 @@ This page display a log in form. If the user is not logged in or signed up, a mo
 ***
 `/questions`
 ***
-This page displays the ten most recent questions, as well as a navigation bar where the user can search questions by topic. Additionally, there will be a login/signup or a logout button _if the user is logged in._ Each question has an update and a delete button _if it belongs to the currently logged in user._ The update button will redirect the user to the `/questions/:id/edit` page. Logged in users can upvote or downvote questions on this page. Finally, it displays a form with which a logged in user can create a new question. 
+This page displays the ten most recent questions, as well as a navigation bar where the user can search questions by topic. Additionally, there will be a login/signup or a logout button _if the user is logged in._ Each question has an update and a delete button _if it belongs to the currently logged in user._ The update button will redirect the user to the `/questions/:id/edit` page. Logged in users can upvote or downvote questions on this page. 
 
 * `GET /questions`
-* `POST /questions`
 
 ***
 `/questions/:id`
