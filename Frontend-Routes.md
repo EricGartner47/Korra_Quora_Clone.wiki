@@ -13,10 +13,9 @@ This page display a log in form. If the user is not logged in or signed up, a mo
 ***
 `/questions`
 ***
-This page displays the ten most recent questions, as well as a navigation bar where the user can search questions by topic. Additionally, there will be a login/signup or a logout button _if the user is logged in._ Each question has an update and a delete button _if it belongs to the currently logged in user._ The update button will redirect the user to the `/questions/:id/edit` page. Logged in users can upvote or downvote questions on this page. Finally, a logged in user can post a new question. 
+This page displays the ten most recent questions, as well as a navigation bar where the user can search questions by topic. Additionally, there will be a login/signup or a logout button _if the user is logged in._ Each question has an update and a delete button _if it belongs to the currently logged in user._ The update button will redirect the user to the `/questions/:id/edit` page. Logged in users can upvote or downvote questions on this page. Finally, a logged in user can click a button that will redirect the user to `/questions/create` to post a new question via a form. 
 
 * `GET /questions`
-* `POST /questions`
 
 ***
 `/questions/:id`
@@ -33,4 +32,25 @@ This page displays an individual question, as well as a navigation bar and a log
 
 * `PUT/PATCH /questions/:id`
 * `DELETE /questions/:id` 
+
+***
+`/questions/create`
+***
+This page allows a user to post an question via a form. Additionally, there will be a logout button. 
+
+* `POST /questions/create`
+
+***
+`/questions/:id/answers`
+***
+This page allows a user to post an answer to a question via a form. Additionally, there will be a logout button. 
+
+* `POST /questions/:id/answers`
+
+***
+`/questions/:id/comments`
+***
+This page allows a user to post an comment to an answer via a form. Additionally, there will be a logout button. 
+
+* `POST /questions/:id/comments`
 
