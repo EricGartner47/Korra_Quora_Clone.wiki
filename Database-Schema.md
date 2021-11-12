@@ -6,7 +6,7 @@ Users
 | id            | integer       | not null, PK              |
 | username      | string        | not null, unique          |
 | email         | string        | not null, indexed, unique |
-| password      | string.binary | not null                  |
+| hashedPassword| string.binary | not null                  |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
 
