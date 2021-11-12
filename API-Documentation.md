@@ -16,9 +16,3 @@ This web app uses the following API routes to dynamically update the page to cre
   * `PUT/PATCH /api/questions/:id/comment`
   * `DELETE /api/questions/:id/comment`
 
-## Questions
-***
-* A logged in user may create a question and delete one of their own questions without causing a refresh/redirect.
-  * `POST /api/questions`
-  * `DELETE /api/questions/:id`
-
