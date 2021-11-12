@@ -3,7 +3,7 @@ User-facing routes
 ***
 `/`
 ***
-Log in page. This page display a log in form. If the user is not logged in or signed up, a modal will pop up asking the user to login or signup. 
+This is the splash page where a user can log in or sign up. This page will display a log in/sign up form. If the user is not logged in or signed up, a modal will pop up asking the user to login or sign up. 
 
 * `GET /`
 * `POST /login`
