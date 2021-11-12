@@ -5,3 +5,4 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Questions 
 ***
 * A logged in user may delete one of their own questions, removing it from the list of questions without causing a refresh/redirect.
+  * `DELETE //`
