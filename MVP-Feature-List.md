@@ -26,7 +26,7 @@
 ## 6. Search 
 * user should be able to post a search
 * user should be able to view questions based on their search
-## 7. Topics/Tags
+## 7. Topics
 * user or not logged in user should be able to view questions by topics 
 ## 8. Production README
 * brief explanation of what the site is and does
