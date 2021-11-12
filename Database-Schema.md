@@ -1,5 +1,3 @@
-[https://dbdiagram.io/d/618db1c402cf5d186b522321](Table Diagram)
-
 ![Table Diagram](https://github.com/EricGartner47/QuoraClone-GroupProject/blob/main/Korra%20.png)
 Users
 | Column name   | Data Type     | Details                   |
