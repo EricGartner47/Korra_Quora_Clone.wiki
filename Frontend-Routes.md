@@ -4,7 +4,7 @@ User-facing routes
 `/`
 ***
 Log in page
-This page display a log in form
+This page display a log in form. If the user is not logged in or signed up, a modal will pop up asking the user to login or signup. 
 * `GET /`
 * `POST /`
 * `POST /sign-up`
@@ -12,7 +12,18 @@ This page display a log in form
 ***
 `/questions`
 ***
-Questions page
-This page displays the ten most recent questions, as well as nav bar where the user can search questions by topic
+This page displays the ten most recent questions, as well as a navigation bar where the user can search questions by topic. Additionally, there will be a login/signup or a logout button _if the user is logged in._ Each question has an update and a delete button _if it belongs to the currently logged in user._ Logged in users can upvote or downvote questions on this page. Finally, it displays a form with which a logged in user can create a new question. 
 * `GET /questions`
-* ``
+* `POST /questions`
+* `DELETE /questions/:id`
+
+***
+`/questions/:id`
+***
+This page displays an individual question with associated comments and votes, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the question, the page also displays an update and a delete button. Logged in users can upvote or downvote a question as well as an answer. Logged in users can also post comments to answers, as well as comments on comments to answers. The logged in owners of those comments can update or delete them. 
+
+* `GET /questions/:id`
+* `POST /questions/:id/votes`
+* `DELETE /questions/:id/votes`
+* `POST /questions/:id/comments`
+* `DELETE /questions/:id/comments` 
