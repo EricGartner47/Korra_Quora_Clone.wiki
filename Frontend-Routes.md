@@ -22,7 +22,7 @@ This page displays the ten most recent questions, as well as a navigation bar wh
 This page displays an individual question with associated answers and votes, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the question, the page also displays an update and a delete button. The update button will redirect the user to the `/questions/:id/edit` page. 
 
 * `GET /questions/:id`
-* `DELETE /questions/:id`
+* `POST /questions/:id/delete`
 
 ***
 `/questions/:id/edit`
