@@ -1,4 +1,4 @@
-![Table Diagram](https://drive.google.com/file/d/1SPuYunrlKCYvBQzmHa6Fh81dEUWT7cKx/view?usp=sharing)
+![Table Diagram](https://drive.google.com/file/d/1SPuYunrlKCYvBQzmHa6Fh81dEUWT7cKx/preview)
 Users
 | Column name   | Data Type     | Details                   |
 | ------------- | ------------- | ------------------------- |
