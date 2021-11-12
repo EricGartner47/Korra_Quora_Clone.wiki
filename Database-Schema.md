@@ -1,5 +1,3 @@
-[https://dbdiagram.io/d/618db1c402cf5d186b522321](Table Diagram)
-
 
 Users
 | Column name   | Data Type     | Details                   |
