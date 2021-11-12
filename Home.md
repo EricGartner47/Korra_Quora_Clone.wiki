@@ -1,4 +1,4 @@
-Welcome to the QuoraClone-GroupProject wiki!
+Welcome to the Korra Group Project wiki!
 
 [Feature List](https://github.com/EricGartner47/QuoraClone-GroupProject/wiki/MVP-Feature-List)
 
