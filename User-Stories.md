@@ -43,12 +43,12 @@
       * So that I can read and interact with most recent questions
 ## Update Question
 * As a logged in User, I want to be able to update a question I posted
-  * When I am on the `/questions/:id`
-    * I can view the content of the question, as well as the votes
+  * When I am on the `/questions/:id/edit`
+    * I can view the content of the question
       * So that I can read and update the question
 ## Delete Question
 * As a logged in User, I want to be able to delete a question I posted
-  * When I am on the `/questions/:id`
+  * When I am on the `/questions/:id` , `/questions/:id/edit` or `/questions`
     * I can view the content of the question, as well as the votes
       * So that I can read and I can delete the question
 ***
@@ -56,21 +56,44 @@
 # Answers
 ## Create Answer
 * As a logged in User, I want to be able to post an answer
-  * When I'm on the `/questions` page 
-    * I can write and submit a new question
+  * When I'm on the `/questions/:id` page 
+    * I can write and submit a new answer
       * So that I can share my answers
 ## View Answer
 * As a logged in User, I want to be able to view the answers to the question
-  * When I'm on the `/questions`
-    * I can view the 10 most recent answers
-      * So that I can read and interact with most recent answers
+  * When I'm on the `/questions/:id`
+    * I can view all the answers
+      * So that I can read and interact with the answers
 ## Update Answer
 * As a logged in User, I want to be able to update an answer I posted
   * When I am on the `/questions/:id`
-    * I can view the content of the answer, as well as the votes
+    * I can view the content of the answer
       * So that I can read and update the answer
 ## Delete Answer
 * As a logged in User, I want to be able to delete an answer I posted
   * When I am on the `/questions/:id`
-    * I can view the content of the answer, as well as the votes
+    * I can view the content of the answer
       * So that I can read and I can delete the answer
+***
+
+# Comments
+## Create Comment
+* As a logged in User, I want to be able to post a comment to an answer
+  * When I'm on the `/questions/:id` page 
+    * I can write and submit a new comment
+      * So that I can share my comments
+## View Comment
+* As a logged in User, I want to be able to view the comments to an answer
+  * When I'm on the `/questions/:id`
+    * I can view all the comments to the answers
+      * So that I can read and interact with the comments
+## Update Comment
+* As a logged in User, I want to be able to update a comment I posted
+  * When I am on the `/questions/:id`
+    * I can view the content of the comment
+      * So that I can read and update the comment
+## Delete Answer
+* As a logged in User, I want to be able to delete a comment I posted
+  * When I am on the `/questions/:id`
+    * I can view the content of the comment
+      * So that I can read and I can delete the comment
