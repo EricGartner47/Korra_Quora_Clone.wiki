@@ -38,9 +38,11 @@ Answers
 | id            | integer       | not null, PK              |
 | content       | text          | not null                  |
 | questionId    | integer       | not null, FK              |
+| userId        | integer       | not null, FK              |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
 * `questionId` references `questions` table
+* `userId` references `users` table
 
 Comments
 | Column name   | Data Type     | Details                   |
@@ -48,9 +50,11 @@ Comments
 | id            | integer       | not null, PK              |
 | content       | text          | not null                  |
 | answerId      | integer       | not null, FK              |
+| userId        | integer       | not null, FK              |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
 * `answerId` references `answers` table
+* `userId` references `users` table
 
 Bonus: Comments on Comments
 | Column name   | Data Type     | Details                   |
