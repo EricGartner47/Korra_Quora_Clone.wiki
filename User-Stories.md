@@ -84,7 +84,7 @@
 # Comments
 ## Create Comment
 * As a logged in User, I want to be able to post a comment to an answer
-  * When I'm on the `/questions/:id/answers/:id/comments` page 
+  * When I'm on the `answers/:id/comments` page 
     * I can write and submit a new comment
       * So that I can share my comments
 ## View Comment
