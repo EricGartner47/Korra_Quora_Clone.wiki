@@ -1,5 +1,2 @@
-Welcome to the Korra Group Project wiki!
+Welcome to the Korra Group Project wiki! This is a fullstack group project which focused on developing a clone website that functions similarly to Quora. 
 
-[Feature List](https://github.com/EricGartner47/QuoraClone-GroupProject/wiki/MVP-Feature-List)
-
-[User Stories](https://github.com/EricGartner47/QuoraClone-GroupProject/wiki/User-Stories)
