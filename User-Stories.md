@@ -92,6 +92,11 @@
   * When I'm on the `/questions/:id`
     * I can view all the comments to the answers
       * So that I can read and interact with the comments
+## Update Answer
+* As a logged in User, I want to be able to update a comment I posted
+  * When I am on the `/questions/:id`
+    * I can view the content of the comment
+      * So that I can read and update the comment
 ## Delete Comment
 * As a logged in User, I want to be able to delete a comment I posted
   * When I am on the `/questions/:id`
