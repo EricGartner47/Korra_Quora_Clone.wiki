@@ -46,6 +46,11 @@ This page allows a user to post an answer to a question via a form. Additionally
 * `POST /questions/:id/answers`
 
 ***
+This page displays an individual answer, as well as a navigation bar and a logout button _because a user cannot edit a question unless he/she owns the question and is logged in._ 
+
+* `PUT /answers/:id/edit`
+
+***
 `/answers/:id/comments`
 ***
 This page allows a user to post an comment to an answer via a form. Additionally, there will be a logout button. 
