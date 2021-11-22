@@ -20,7 +20,6 @@
 * only logged in users should post answers to question
 ## 5. Comments
 * user should be able to post reply to answers on question
-* user should be able to update reply to answers on question
 * user should be able to delete reply to answers on question 
 * user should be able to view replies to answers on question 
 ## 6. Search 
